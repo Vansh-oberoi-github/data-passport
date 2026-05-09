@@ -1,0 +1,6 @@
+id,first_name,last_name,email,phone,ssn,date_of_birth,credit_card,medical_condition
+1,John,Doe,john.doe@example.com,555-0101,000-11-2222,1980-05-14,4532-1111-2222-3333,Diabetes Type 2
+2,Jane,Smith,jane.smith@example.com,555-0202,111-22-3333,1992-08-22,4532-2222-3333-4444,Hypertension
+3,Alice,Johnson,alice.j@example.com,555-0303,222-33-4444,1975-11-03,4532-3333-4444-5555,None
+4,Bob,Williams,bob.w@example.com,555-0404,333-44-5555,1988-02-19,4532-4444-5555-6666,Asthma
+5,Charlie,Brown,charlie.b@example.com,555-0505,444-55-6666,1995-09-10,4532-5555-6666-7777,None
